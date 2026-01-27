@@ -1,0 +1,175 @@
+/* chat.css - الكود الكامل والنهائي */
+:root {
+    --red: #ff4d4d;
+    --dark: #990000;
+    --white: #ffffff;
+    --bg: #f0f2f5;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Cairo', sans-serif;
+    background: var(--bg);
+}
+
+/* حاوية الصفحة لتوسيط كل شيء */
+.main-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* صندوق الشات المحجم */
+.chat-container {
+    width: 100%;
+    max-width: 450px; /* حجم الشات في نص الشاشة */
+    height: 85vh;
+    background: var(--white);
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+    border: 1px solid #eee;
+}
+
+/* الهيدر الخاص بالشات */
+.chat-header {
+    background: var(--white);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 2px solid var(--red);
+}
+
+.steth { font-size: 30px; }
+
+.title-area strong {
+    display: block;
+    color: var(--dark);
+    font-size: 1.1rem;
+    font-weight: 900;
+}
+
+.title-area small {
+    color: #888;
+}
+
+/* منطقة الرسائل */
+#chatBox {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #fafafa; /* خلفية الرسائل */
+}
+
+/* تصميم الفقاعات */
+.msg {
+    max-width: 85%;
+    padding: 12px 18px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.system {
+    align-self: flex-start;
+    background: #fff;
+    border: 1px solid #ddd;
+    color: #333;
+    border-right: 5px solid var(--dark);
+}
+
+.user {
+    align-self: flex-end;
+    background: var(--red);
+    color: #fff;
+    border-bottom-left-radius: 2px;
+}
+
+/* منطقة الأزرار أسفل الشات */
+#inputArea {
+    padding: 20px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    border-top: 1px solid #eee;
+}
+
+.opt-btn {
+    padding: 12px 35px;
+    border-radius: 12px;
+    border: 2px solid var(--red);
+    background: transparent;
+    color: var(--red);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Cairo';
+}
+
+.opt-btn:hover {
+    background: var(--red);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* كارت التشخيص النهائي */
+.diag-card {
+    background: #fff;
+    border: 2px solid var(--dark);
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(153,0,0,0.1);
+}
+
+.diag-card h2 {
+    color: var(--dark);
+    margin: 0 0 10px 0;
+    font-size: 1.4rem;
+    font-weight: 900;
+}
+
+.diag-card p {
+    color: #555;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: var(--red);
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: var(--dark);
+}
+
+/* تخصيص السكرول بار (Scrollbar) */
+#chatBox::-webkit-scrollbar { width: 5px; }
+#chatBox::-webkit-scrollbar-thumb { background: #ddd; border-radius: 10px; }

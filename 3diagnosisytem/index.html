@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>3D Diagnosis System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.babylonjs.com/babylon.js"></script>
+    <script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script>
+</head>
+<body>
+
+<div id="loginPage" class="page">
+    <div class="mini-nav"></div>
+    <div class="center-card">
+        <div class="icon-top">🩺</div>
+        <h1 class="main-title">3D Diagnosis System</h1>
+        <p class="sub-title">نظام التشخيص الطبي التفاعلي</p>
+        <div class="input-area">
+            <input type="text" id="username" placeholder="أدخل اسمك | Enter Your Name">
+        </div>
+        <button id="loginBtn" class="primary-btn">ابدأ الفحص الآن</button>
+    </div>
+</div>
+
+<div id="mainPage" class="page hidden">
+    
+    <div id="canvasContainer">
+        <canvas id="renderCanvas"></canvas>
+        <div class="ui-hint">انقر لتحديد العضو المصاب</div>
+        <div id="selectionOverlay" class="hidden">
+            <div class="info-bubble">
+                <h1 id="arName"></h1>
+                <h2 id="enName"></h2>
+                <div class="progress-line"><div class="fill"></div></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

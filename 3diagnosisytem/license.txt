@@ -1,0 +1,11 @@
+Model Information:
+* title:	Human Models Set - Male/Female (Rigged)
+* source:	https://sketchfab.com/3d-models/human-models-set-malefemale-rigged-7311fcfdc03e4234900eeced42a1e669
+* author:	lzyassoul (https://sketchfab.com/lzyassoul)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Human Models Set - Male/Female (Rigged)" (https://sketchfab.com/3d-models/human-models-set-malefemale-rigged-7311fcfdc03e4234900eeced42a1e669) by lzyassoul (https://sketchfab.com/lzyassoul) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
